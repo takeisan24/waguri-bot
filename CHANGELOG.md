@@ -24,7 +24,7 @@ Khoảng 90 commit từ v2.6.0 (24/09/2026). Các commit không có số PR là 
 - Thuế tài sản chỉ thu một lần mỗi 24 giờ; đã có công cụ bồi hoàn cho trường hợp thu lặp, sau đó gỡ công cụ.
 - Quỹ tín dụng Kikyo (`/loan`): cho vay và trả nợ chạy đúng; chỉ tính khoản vay còn hiệu lực trong số liệu.
 - Nút Sổ Sứ Mệnh (Battle Pass) nhận được quà; nút Tiệm Bánh đã hết hạn không còn sáng.
-- Tăng độ tin cậy phản hồi tương tác: tính đồng hồ ack từ hạn thật, ack trước khi ghi, tra ngôn ngữ lười, nút `work:again` không tra ngôn ngữ trước ack (#14), dừng khi token đã chết, bắt sớm lỗi 429 bất ngờ.
+- Tăng độ tin cậy phản hồi tương tác: tính đồng hồ ack từ hạn thật, ack trước khi ghi, tra ngôn ngữ lười, nút `work:again` không tra ngôn ngữ trước ack (#14), dừng khi interaction đã hết hạn, bắt sớm lỗi 429 bất ngờ.
 - `/help` nói đúng lệnh, đúng nhóm; nhận cả tên subcommand cũ trong lúc client Discord cập nhật; nhãn tiếng Việt không còn lẫn vào người dùng tiếng Anh.
 - `/work` đọc đúng kịch bản nghề; `/bakery` thu không còn lỗi `TypeError`; quiz trivia nói rõ câu trả lời của người bắt đầu không tính điểm.
 - Bỏ qua xoay presence khi client đã bị huỷ (#12); dừng vòng hẹn giờ và bắt reject khi crash.
