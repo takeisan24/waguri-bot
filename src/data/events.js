@@ -44,6 +44,7 @@ const EVENTS = [
     // --- Quốc tế phổ biến ở VN ---
     { id: 'giang_sinh', name: 'Giáng Sinh', emoji: '🎄', mult: 1.5,
       solar: [[24, 12], [25, 12]],
+      image: 'CHRISTMAS_BANNER',
       blessing: 'Giáng Sinh an lành nha~ 🎄 Waguri chúc cậu một mùa lễ ấm áp bên người thương! 🎁' },
     { id: 'tet_duong', name: 'Tết Dương Lịch', emoji: '🎆', mult: 1.5,
       solar: [[1, 1]],
