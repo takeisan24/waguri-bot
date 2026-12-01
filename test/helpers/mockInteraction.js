@@ -39,6 +39,9 @@ function makeInteraction({ sub, options = {}, userId = OWNER_ID, locale = 'vi', 
         // isOwner() gọi client.application.fetch() thật -> trả owner giả để đi ĐÚNG
         // đường xác thực thật thay vì vá đè hàm isOwner.
         application: { fetch: async () => ({ owner: { id: owners[0] } }) },
+        // Client thật luôn có cache server. Thiếu nó thì mọi chỗ tra tên server
+        // (vd. `tenServer` ở /eco-admin report) ném TypeError chỉ trong test.
+        guilds: { cache: new Map([[GUILD_ID, { id: GUILD_ID, name: 'Guild Test' }]]) },
     };
 
     const interaction = {
