@@ -45,6 +45,19 @@ test('Smoke tầng lệnh: /eco-admin', async t => {
             getLedgerFlow: async () => ([{ source: 'daily_claim', vao: 1200, ra: 0, rong: 1200 }]),
             getLedgerTopGainers: async () => ([{ user_id: OWNER_ID, username: 'NguoiTest', rong: 500 }]),
             getActivityByDay: async () => ([{ ngay: '2026-08-14', so_nguoi: 37 }]),
+            // Phải thay cả hàm này: bỏ sót thì khi máy có .env, test gọi DB THẬT, nhận
+            // danh sách server tắt AI thật và kết quả phụ thuộc dữ liệu prod/test.
+            // Một server có trong cache (hiện tên), một server không (hiện ID).
+            aiOverview: async () => ({
+                hom_nay: { nguoi: 3, luot: 12 },
+                tich_luy: { nguoi_tung_chat: 20, quay_lai_2_ngay: 5 },
+                ngan_sach_da_dung: 40,
+                server_tat_ai: [
+                    { guild_id: '200000000000000002', so_nguoi: 193 },
+                    { guild_id: '999000000000000009', so_nguoi: 7 },
+                ],
+                server_gioi_han_kenh: [],
+            }),
         });
         try {
             const { interaction, calls } = makeInteraction({ sub: 'report' });
@@ -54,6 +67,8 @@ test('Smoke tầng lệnh: /eco-admin', async t => {
             const chu = textOf(calls);
             assert.match(chu, /Tổng cung tiền/, 'render đúng nhánh telemetry');
             assert.ok(chu.includes(config.CURRENCY), 'có ký hiệu tiền tệ — biến C giải đúng');
+            assert.ok(chu.includes('**Guild Test**'), 'server có trong cache phải hiện TÊN');
+            assert.ok(chu.includes('`999000000000000009`'), 'server ngoài cache phải hiện ID');
         } finally { khoiPhuc(); }
     });
 
