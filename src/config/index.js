@@ -94,6 +94,12 @@ module.exports = {
         HALLOWEEN_PUMPKIN: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/seasonal/halloween_pumpkin.jpg',
         HALLOWEEN_WITCH: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/seasonal/halloween_witch.jpg',
         HALLOWEEN_COSTUME: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/seasonal/halloween_costume.jpg',
+        // Giáng Sinh (24–25/12). URL raw chỉ sống sau khi nhánh đã merge vào master.
+        CHRISTMAS_BANNER: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/banners/banner_christmas.jpg',
+        CHRISTMAS_REINDEER: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/seasonal/christmas_reindeer.jpg',
+        CHRISTMAS_SLEEPY: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/seasonal/christmas_sleepy.jpg',
+        CHRISTMAS_SWEATER: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/seasonal/christmas_sweater.jpg',
+        CHRISTMAS_HOOD: 'https://raw.githubusercontent.com/takeisan24/waguri-bot/master/web/public/assets/seasonal/christmas_hood.jpg',
     },
 
     LEVELING: {

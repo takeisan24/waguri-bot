@@ -12,6 +12,7 @@ Khoảng 90 commit từ v2.6.0 (24/09/2026). Các commit không có số PR là 
 - Cổng thu nhập ngày cho `/work` và `/fish /mine /chop`: thu nhập chủ động trong ngày được trả giảm dần theo dải, kèm trần ngày chung cho các nguồn kiếm lặp lại. Đợt 1 chạy chế độ ghi log, Đợt 2 bật áp dụng thật (#7, #13).
 - Nhật ký vòng đời bot gửi về kênh log Discord (khởi động, tắt gọn, crash) (#11).
 - Mùa lễ Halloween theo lịch dương: 2 vật phẩm mới, trick-or-treat qua `/crate`, huy hiệu Bí Ngô.
+- Thông báo sự kiện Giáng Sinh (24–25/12) có banner riêng thay cho ảnh Waguri ngẫu nhiên (#19).
 - Người chơi tự chọn ngôn ngữ, không còn khoá theo ngôn ngữ dùng lần đầu; bổ sung 79 nhãn lựa chọn tiếng Anh, đổi 23 subcommand và 9 option sang tên tiếng Anh (tên lệnh giữ nguyên theo ngôn ngữ).
 - Context menu thành lối vào mỏng, thêm "View Inventory".
 - Đo lường lệnh được lưu vào DB để theo dõi các cổng nghiệm thu; gửi thống kê bot về web.
