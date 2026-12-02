@@ -4,7 +4,7 @@ Mọi thay đổi đáng chú ý của Waguri được ghi ở đây. Định d�
 
 Các bản trước v2.7.0 xem ở trang [Releases](https://github.com/takeisan24/waguri-bot/releases) và `web/src/data/changelogs.json`.
 
-## [2.7.0] - Chưa phát hành
+## [2.7.0] - 2026-12-03
 
 Khoảng 90 commit từ v2.6.0 (24/09/2026). Các commit không có số PR là commit đẩy thẳng lên `master`.
 
@@ -37,9 +37,11 @@ Khoảng 90 commit từ v2.6.0 (24/09/2026). Các commit không có số PR là 
 - Thu hồi quyền đọc ẩn danh (anon) ở `study_shop_catalog` và `bakery_completed_orders`.
 - Nâng Next.js 16.2.9 lên 16.4.5 (vá lỗ hổng thực thi mã từ xa), `undici` 6.29.1, `discord.js` 14.27.0.
 - `npm audit fix` cho bot và web; bot còn 0 cảnh báo, gói chạy thật của web còn 0 (#10).
+- Vá 3 lỗ tiền nằm ngoài phạm vi #7: `/crate` và `/farm box` nhận tiền qua RPC `nhan_tien_lop_b` có kẹp trần ngày và báo đúng số thực nhận; đơn bánh VIP tính vào trần ngày; gỡ RPC `bakery_collect` cũ không còn dùng (migration 0166, 0167) (#8).
 
 ### Nội bộ
 - CI chạy trên máy bằng `npm run ci:local`, tắt GitHub Actions (#9).
 - Gỡ `nodemon` (dùng `node --watch`) (#10) và gỡ SDK `@google/generative-ai` thừa, giữ `@google/genai` (#16).
 - Cổng kiểm DB: bù sổ migration 0149-0151, giới hạn kiểm trôi DB theo đối tượng migration khai báo, sinh lại ảnh chụp schema (#15).
+- Cập nhật ảnh chụp schema sau khi áp 0166/0167 (#18); smoke test `/eco-admin report` không còn gọi DB thật khi máy có `.env` (#20).
 - Cập nhật `AGENTS.md`; đổi link bio ở footer web.
