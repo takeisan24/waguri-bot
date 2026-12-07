@@ -23,7 +23,7 @@
     "check-command-refs": "node scripts/check-command-refs.js",
     "db:snapshot": "node scripts/db-snapshot.js",
     "check-db": "node scripts/check-db-applied.js && node scripts/check-db-drift.js && node scripts/db-snapshot.js --check && node scripts/db-catalog.js --check && node scripts/check-rpc-anon.js",
-    "test": "node scripts/check-pet-mirror.js && node scripts/check-command-refs.js && node scripts/check-i18n-coverage.js && node scripts/check-i18n-bot.js && node scripts/check-i18n-data.js && node --test",
+    "test": "node scripts/check-pet-mirror.js && node scripts/check-command-refs.js && node scripts/check-i18n-coverage.js && node scripts/check-i18n-bot.js && node scripts/check-i18n-data.js && node --require ./scripts/chan-webhook-khi-test.js --test",
     "prepare": "git config core.hooksPath scripts/git-hooks || exit 0",
     "check-i18n-bot": "node scripts/check-i18n-bot.js",
     "db:catalog": "node scripts/db-catalog.js",
